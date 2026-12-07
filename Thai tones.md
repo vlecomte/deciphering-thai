@@ -1,4 +1,5 @@
-## 2025-02-22
+## 2025
+### Feb 22
 - falling (e.g. dai41 = "fine", mœng41)
 	- falls more slowly than mandarin for sure
 - rising (e.g. leeu25 = "and then", muk24)
@@ -7,7 +8,7 @@
 - medium-high with stop (e.g. xap4)
 - ... but maybe that's just my mandarin ears hearing what they want...
 - actually all stopped syllables are slightly rising??
-## 2025-12-06
+### Dec 6
 (based on hearing the numbers 1–10)
 - current guess:
 	- level tone: nœng443, hok4, dyet4, bæt343, sip4
@@ -37,7 +38,8 @@
 		- mid falling: neng32, bæt32
 		- level (short): hok3, dyet3, sit3
 	- so a reasonable way to denote it would be to use 2, 4, 3 for the first three and no tone marker for the others?
-## 2026-11-12
+## 2026
+### Nov 12
 - more evidence in this conversation:
 	- yim3 lai51 a, mœng41: what was that smile about?
 	- pomg me de yim24: i didn't smile
@@ -59,7 +61,7 @@
 		- 21 -> 0th? because just very low
 		- 32 -> 1st tone
 		- level (short): 5th (not notated)
-## 2026-11-13
+### Nov 13
 - direct evidence of sandhi:
 	- nœng44 sång223 sam11(3): 1, 2, 3 (quickly)
 - gender variation / pitch heights:
@@ -69,9 +71,33 @@
 	- (and suggests that de is "1st tone" and måk is actually "4th tone")
 - more evidence of sandhi or wrong tones
 	- sai1 wen4 due41: you wear glasses!
-## 2026-11-15
+### Nov 15
 - beng3 he3 bang44 luk31:
 	- seems like 41 always becomes 31 after 44?
 - mæ43 o, løm25 a lai41 ya: mom? what's up? (why are you back)
 	- løm32 (??) låk4 ba do1 hång41
 	- is it a sandhi rule that 25 becomes 32 before short 4??
+### Nov 19
+- sam11 tong4 hæ43 (!! seemingly) sit2: 3:50am
+	- pretty surprising sandhi if i heard it correctly :o
+- de43 mång32 hen21 la pi: i can see!!
+	- harder to conclude something though because i'm not super confident about the tone of hen and i have no idea about mång
+	- (and i'm not super sure about those numbers i kept hearing one possibility and the other lol)
+### Nov 27
+- gu ja on21 gœn4 he44 me35 hæ43 sen21: (something about not having received the 5000?)
+	- so 41 becomes 43 before 21?
+- (...) sång23 sen21(4)
+	- 11 becomes 23 before 21?
+- (although at this point maybe the odds are stacking in favor of having just misheard hæ?)
+- idea: one could probably get a lot of information about how tones and sandhi work from looking at repeated adjectives (?) like "jin jing", "su su", etc.
+- separately i'm starting to wonder if there is a separate high tone for things like chåp44 that seem to be consistently high as opposed to things like de323 (the name "day") which are more mid and moody?
+### Nov 29
+- wai31 mai25 pi41: are you okay bro?
+	- maybe could be sandhi, but kind of weird because it was specifically "de, wai25 mai" before?
+	- pi wai21, (inaudible): i'm okay!
+		- even more confused tbh
+- dyet3 sip2: 70
+	- so 3 becomes 2 after 3?
+- (...) bæ32 sip2 (...): 80
+	- so 3 becomes2 after 32 as well?
+- (also both show that finals can be really cursed)

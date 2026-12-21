@@ -4,7 +4,8 @@ the current rules:
 - no subtitles
 - no dictionaries
 - look up _nothing about the language whatsoever_
-- try to avoid picking up the script as much as possible (even by accident)
+- ~~try to avoid picking up the script as much as possible (even by accident)~~
+	- *update 2026-12-19: just don't put a lot of active effort into it*
 - it's okay to rewind but not to slow down or otherwise manipulate the audio
 
 ## some questions you might have

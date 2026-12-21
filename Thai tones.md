@@ -1,3 +1,26 @@
+## Current model
+### Tone inventory (but decreasing length)
+- low, maybe rise: sång11(4), sam11(4)
+- mid rising: lu25 (and probably many other known words)
+- mid falling (or just mid long): nœng32, bæt32, sip32
+- high falling: hæ41, gau41
+- low falling (short-ish): si21
+- level (short): hok3, dyet3
+### Proposed numbers (if model is correct)
+- 25 -> 2nd tone
+- 114 -> 3rd tone
+- 41 -> 4th tone
+- 21 -> 0th? because just very low
+- 32 -> 1st tone
+- 3 -> 5th (not notated)
+### Sandhi rules
+- "sawtooth" rules:
+	- upwards
+	- 3 -> 24 before 32
+	- 114 -> 23 before other low tone
+	- 114 -> 21 before 32
+- 41 -> 43 before other falling tone
+- 3 -> 2 after other middle tone
 ## 2025
 ### Feb 22
 - falling (e.g. dai41 = "fine", mœng41)
@@ -44,7 +67,7 @@
 	- yim3 lai51 a, mœng41: what was that smile about?
 	- pomg me de yim24: i didn't smile
 	- mœng yim251: you so clearly did!!
-	- okay to me this is very strong evidence that there are two rising tones:
+	- okay to me this is somewhat strong evidence that there are two rising tones:
 		- the one that starts low and *sometimes* rises like sång114, sam114 (very similar to mandarin 3rd tone)
 		- the one that starts level-ish and often (but not always) goes up and comes back down if exaggerated (very similar to mandarin 2nd tone)
 	- so the model would be:
@@ -64,30 +87,33 @@
 ### Nov 13
 - direct evidence of sandhi:
 	- nœng44 sång223 sam11(3): 1, 2, 3 (quickly)
+	- 114 + 114 -> 223 + 11(3)
 - gender variation / pitch heights:
 	- au31, nong3 måk51 nong3 de4343 (bride speaking): hey, måk, day!!
 	- nong de32, nong måk41 (groom speaking)
 	- pretty consistent tbh... just that males have narrower range probably
 	- (and suggests that de is "1st tone" and måk is actually "4th tone")
-- more evidence of sandhi or wrong tones
+- more evidence of sandhi or wrong tones:
 	- sai1 wen4 due41: you wear glasses!
+		- 41 + 41 -> 4 + 41?
 ### Nov 15
 - beng3 he3 bang44 luk31:
 	- seems like 41 always becomes 31 after 44?
 - mæ43 o, løm25 a lai41 ya: mom? what's up? (why are you back)
 	- løm32 (??) låk4 ba do1 hång41
-	- is it a sandhi rule that 25 becomes 32 before short 4??
+	- 24 + 3 -> 32 + 3?
 ### Nov 19
 - sam11 tong4 hæ43 (!! seemingly) sit2: 3:50am
-	- pretty surprising sandhi if i heard it correctly :o
+	- 41 + 3 -> 43 + 2
+	- (pretty surprising sandhi if i heard it correctly :o)
 - de43 mång32 hen21 la pi: i can see!!
 	- harder to conclude something though because i'm not super confident about the tone of hen and i have no idea about mång
 	- (and i'm not super sure about those numbers i kept hearing one possibility and the other lol)
 ### Nov 27
 - gu ja on21 gœn4 he44 me35 hæ43 sen21: (something about not having received the 5000?)
-	- so 41 becomes 43 before 21?
+	- 41 + 21 -> 43 + 21
 - (...) sång23 sen21(4)
-	- 11 becomes 23 before 21?
+	- 11(4) + 21 -> 23 + 21
 - (although at this point maybe the odds are stacking in favor of having just misheard hæ?)
 - idea: one could probably get a lot of information about how tones and sandhi work from looking at repeated adjectives (?) like "jin jing", "su su", etc.
 - separately i'm starting to wonder if there is a separate high tone for things like chåp44 that seem to be consistently high as opposed to things like de323 (the name "day") which are more mid and moody?
@@ -97,7 +123,22 @@
 	- pi wai21, (inaudible): i'm okay!
 		- even more confused tbh
 - dyet3 sip2: 70
-	- so 3 becomes 2 after 3?
+	- 3 + 3 -> 3 + 2
 - (...) bæ32 sip2 (...): 80
-	- so 3 becomes2 after 32 as well?
+	- 32 + 3 -> 32 + 2?
 - (also both show that finals can be really cursed)
+### Dec 9
+- yak3 (?) bång21 nå wat4... sång21 xån44...
+	- (the 21 was *very* clear; high values on the high end because young female speech)
+	- 114 + 32 -> 21 + 33?
+- ren32 jit21 gap2 (almost toneless) wan4321: renji and wan
+- jing3 jing32: to be honest
+### Dec 19
+- hæ33 pan21: five hundred
+	- 41 + 41 -> 33 + 21
+- bæt322 pan31: eight hundred
+- pom1 lang24 xun3: i love you
+	- 3 + 32 -> 24 + 3
+- bœng43 ma41 å: did you just arrive?
+	- bœng42 ma31 xap: yes i did
+	- 41 + 41 -> 42 + 31?

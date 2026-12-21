@@ -701,7 +701,7 @@ start of ep. 5
 - gin noi51: open your mouth / try this
 ### Oct 17
 (till end of ep. 12)
-- ik21 leeu24 wa: that's so unfair / this can't be true / i'm so sad (??)
+- yik21 leeu24 wa: that's so unfair / this can't be true / i'm so sad (??)
 - me ploi213: i don't mind / it doesn't matter / that's no reason not to kiss
 - hao na4 lak op høm lå1: what's so good about him?
 	- na42 lak sip21, na lap ma41, na lak o kad ya nal le: (describing good qualities of sky??)
@@ -1147,7 +1147,6 @@ start of ep. 5
 		- the one that starts level-ish and goes up and comes back down (very similar to mandarin 2nd tone)
 	- but yeah it also makes me feel like i'm not ready to switch to a tone number system yet
 - mm, håm1 kin me li24 ba pi: oh it smells of jasmin here doesn't it?
-	- and håm1 sounds similar to "håp1 jang43: it smells nice", so that's one to track
 - œ, pi måk2 båk (?) wat4, pi pao1 jai gam lai mi33 nong25 lœ xap: måk told me you were pregnant?
 	- wat4 is maybe a particle that introduces the rest of the sentence?
 	- ki5 (or gi) dø3 a la ha bi532?: how many months has it been?
@@ -1317,7 +1316,6 @@ start of ep. 5
 	- maybe this is "wedding"
 	- and he's saying something like "why would you show up at a wedding, of all places (when you didn't stay with your wife)"?
 - mot1 bai41 di25: let's go/leave!!
-	- maybe like "pi måk32, mot11 he4 noi2 dai mai a: måk could you give me a leg massage?"
 - (oh his bro's name is nai11?? that's confusing)
 - høn25, e nai1 me ya pi: is nai here (in this club)?
 	- ja1 ni41 la: over here
@@ -1388,6 +1386,7 @@ start of ep. 5
 	- (unintelligibly provincial response)
 - dong1 nia la nå25: this is it (the hotel?) right here!
 - pan1 ha41, wat1 jam3 ha4 låi25: (saying the price for the room)
+	- *edit 2026-12-21:* that was probably five hundred?
 	- on32 de me pi: can we pay by card?
 - œi pi, lyo21 di51!: wait, ma'am! (as she was leaving bc they don't have cash)
 	- wæ41: what's up?
@@ -1857,11 +1856,11 @@ start of ep. 5
 - (inaudible) giå4 sam1 då ba, le mœng xun: why the three?
 	- sång duå me yim31, si21 duå yœ gœn bai: two and i'm not satisfied, four is too much (??)
 - sång1 sham433 xap: could i pay for two?
-	- låi25 nœng41: (asking for the money?)
+	- låi25 nœng41: (asking for the money?) *edit 2026-12-21: maybe "one hundred", just flipped*
 	- gu liang25: i'm sorry (??)
 - gu ing4 heng21 gœn ba, kai4 ding21 hång4 gån31 sha na: do you want to race up the stars? first one to get to his room wins
 	- gu(ong??) sha na!!: i won
-	- kai4: could be same as "hai" (who)q? or maybe "whoever"?
+	- kai4: could be same as "hai" (who)? or maybe "whoever"?
 	- ding21: get/arrive
 - (okay i'm glad i made my way through the painful first episodes)
 - låp2, låp, låp: move!! / let's hide!! (from the dude's parents)
@@ -1902,6 +1901,7 @@ start of ep. 5
 	- (inaudible)
 	- a lai21: what?
 	- nån1 me lap32
+		- *edit 2026-12-20:* basically "睡不着"?
 - håm21 mœn (?) sœ41 lœ wa: huh it smells the same as the shirt!
 	- me len41 xap, me len: forget i said anything
 - mœng nå31 nia wa?: are you still awake?
@@ -2098,7 +2098,7 @@ start of ep. 5
 	- lœ mœng be ben sa seng dai mai: aren't you one tho lmao
 - gu21, mai41, dai41, ben21, sa33, seng99999: (see above)
 - du25 ni41 di: look at this!
-- pi mut4, sau21 pø41: mut, look over there, i've never seen a man so short, he's perfect for the role
+- pi mut4, sau21 pø41: mut, look over there, i've never seen such a perfect twink, he's perfect for the role
 - sa wåt di xap nång25, nång25 ma4(1) (or ma?) casting (ka si) li41 lœ xa: hi dear, did you come here for the casting?
 	- bau41 xap, pong ma tai1 lu3 xap: no i'm here to take pictures
 - (what the HECK is going on in this show)
@@ -2126,7 +2126,7 @@ start of ep. 5
 - pong jam xun dai41 na25?: (??) but maybe "nice to meet you"?? idk
 - he3 dœt25 bai41: it should be dœt who goes (get wan)
 - hå (or ha) ma ta mai: why did you come here?
-- sha sha25: inhale
+- sha sha25: ~~inhale~~ *2026-12-20 edit: slowly*
 	- gan3 hai21 jai31: hold your breath
 	- bau41 dång1 mai25: exhale
 - kun di hø42 la shai me: feeling better / calmer right?
@@ -2357,7 +2357,7 @@ start of ep. 5
 - xun gap pi nai... mai a, me tam21 nø3 wa1: you and nine... no, i shouldn't ask
 	- tam11 dai4322: ask it!!
 ### Dec 3
-(ep. 5 -> 0:39)
+(ep. 5 -> 0:39 -> 0:39 -> 0:39)
 - wan åk (auk?) ja game: wan is eliminated / out of the game
 - mœng ni21 mai a, tam lai pin11 ma: are you afraid? why are you running away?
 - nai24 (?) åk4333: nine out
@@ -2474,3 +2474,398 @@ start of ep. 5
 - me lu xap, dåm me shai kåm pom lœ xap: i don't know, i'm not the one who put it there
 	- mai41 shai41 kåm21 tœ322, lång man jap ma yu nai gap4 bau21 tœ dai yang ai: if it's not you, why is it in your bag?
 - lang3 le21 ta mai, på32 di: why are you hesitating? post it!
+### Dec 7
+(ep. 8 -> 0:20)
+- au wai25, pom pa xun be gin (...): how about i take you out to eat
+- kip / xip: clip = video?
+- båk2 båk2 jin1 due!: you're really barking (for food) (??)
+- œ, xun, lap be ka fe en21 ba: hey man do you want to go to a cafe?
+- (somewhat later) xap be ka fe en1 ba25?
+- xun ja bai hœng32 nun24, le xun ja be hœng e41: do you want to go forward or backward?
+- xun wa43 lai21: what are you drawing
+	- chang114 e, na42 lak2 ba: an elehant, it's cute isn't it?
+	- da xun na lak mœn chang a: you're as cute as an elephant (???)
+	- wat41 lœi21: go back to drawing!!
+- ni42, dœt32 xap, ben pøn42 na sa4 deng21, len mœn pø ying le si li ti wan len lue: this is third, he's a new friend , he plays in the same series i play in
+- lå4321: he's handsome
+- gin le me yang luk?: have you eaten yet son?
+	- yang42 le xap: not yet!
+- hu jing3 lång21 ne ti vi, na25, ni xun køi3 båk1 mæ: when the show is on TV you need to let me (mom) know
+- wan2345, gin3 pak21 due na lå25: wan, eat your vegetables
+	- xap mæ: yes mom
+	- xun me gin pak a?: you don't eat those?
+	- mm, pong me shå gin pak a
+	- ta xun me gin xun ga ya mai25 (?) pom, ken21 le: if you don't eat something give it to me
+- ni ya, hång11 di32 yut3 ya25: this is delicious
+	- mœn xun ba, hång11 di3 yut4 ya24: delicious just like you (???)
+	- dœt2345???: third wtf
+	- hœi, mœng le he (= hai41?) dœt32 leng ai21, pom pi hu na24: woah woah since where are you calling third now?? i'm pi to you
+	- ne lång le3 hie43 dœt32 si, "hie43 dœt32 xap252": but you can call me "hie third"
+- på mæ xap, mi a lai pom shåei41 me xap?: dad, mom, is there anything i can help with?
+	- me mi lœ luk: none left!
+	- ngan25, pom21 hå1 gap41 (?) gån nœ xap: then i'll be leaving
+	- au, me xan32 ti4 ni4 gå2 lå213: aww you're not staying the night?
+	- lo234, dœt32 lœ xap: how... about third?
+	- dœt gœ non41 ha wan ye: oh third can sleep with you (???)
+	- ja di32 lå2345: that sounds great (???? ironic at least)
+	- ngan, fo4 pom1 kå3 gap41 gån na xap: well we'll still be leaving
+- xun pa41 pom a tam a lai ti ni41 nia: why are you taking me here to do this?
+	- pom he yang1 nang25 hui a gån21 e chœi32345: i wanted to take the boat
+	- ga4 hui1 bu låt2 gœ dai ba: isn't going by car just fine?
+	- gœ mœn mai lå1 men dik41 nai2345: it's not as romantic
+### Dec 8
+(ep. 8 -> 0:33)
+- lu24 jak4 a lå1: you already know each other?
+- ge21 yak ben da ra me shai lå?: you want to be an actor don't you? 
+	- ohh interesting, so r and l *are* different phonemes in more standard/older speech?
+		- i wonder if a difference can be heard at all in the more colloquial/younger speech...
+	- pem yak3 ben2 da3 la32 gœ jing1 mæ41: that's true i want to be an actor
+	- då me shœ41 pom ze en xu42 xai21 gœ dai ngai: but i don't want to partner with just anyone (??)
+	- (...) hu43 gap nai: together with nai?
+	- could be related to pluralizer "hu"?
+- ma2 ni34 xåp xun ma41 le na xun: thank you so much for today
+	- pom me xuam3 suk2 mang31 le ya: i had a lot of fun (??)
+		- (this came up before)
+	- xåp xun xap, pom hu3 me gan a: thanks, me too (??)
+- xun lu ba nia wat, tai lu gap pom a, se21 kang3 la xap: did you know that taking pictures of me costs money
+	- ngan pom me tai la: okay i'll stop taking pictures then
+	- m, me au, tai21 xap: wait no let's take some (starts taking selfies with wan)
+- bai nån32345: go to sleep!!
+	- nån322 be lœi25!!: sleep!!
+### Dec 9
+(ep. 8 -> 0:41)
+- yak3 (?) bång21 nå wat4... sång21 xån44...: sharing a bed... you two...
+- hue31 (?) ya hai41 a?: who were you talking to?
+	- (tbh sounded more like "hu ya")
+	- hue31 gap på41 xap: i was talking to my dad
+	- hue ya på lå? hue gap på ta mai dong3 yim32 ha3 na21 nan2 (?) due: talking to your dad? if you were talking to your dad why were you smiling so stupidly (lol)
+	- (...): (coming up with an excuse)
+	- yak41 sœ21 la, na43 sa ta låk1 jing32, hå yim3 yœ21 ha3 nat21 nan23 na: very funny
+- ren32 jit21 gap2 wan4321: renji and wan
+- xåp xun pi gut si41: quick, thank pi gut (?)
+	- xåp xun xap
+	- wai32 pat21 te2 ja1: you're welcome
+- wan, ta mai xun dai xiet3 jang21?: wan, why are you 发呆ing?
+- jing3 jing32: to be honest
+- xån1 gle24 (??) na xap32222: congratualtions
+	- oh lol it's probably just 音译
+	- geng21 jang3 le21: (generic praise)
+### Dec 10
+(ep. 8 -> 0:47)
+- pom me gin3 bæt31: i don't eat peppers
+- xun32 chap4 du3 nang24 ba: you like your food spicy?
+	- nang24 lå24, me hå43 en32 a, da ka4 du3 dai51: yes but it doesn't have to be, mild food is fine too
+### Dec 12
+(finish ep. 8)
+- ... ta32 xun2 yak na: ... if you want
+	- yak21: i do
+- pom hå tot4 na24, pom hå3 me du23 lœng42 ni21 jing jing le: i'm sorry, i didn't know about this, for real
+- wan41
+	- hm24?
+	- ben43 fæn322 hom1 me?: will you be my boyfriend?
+	- (AAAAAHHHHHHHHHHH)
+	- pom1 chap32 xun1 jin jing32 na: i really like you
+		- the fact that "å" in chåp sometimes sounds like "a" makes me think that either my choice of notation wasn't that unreasonable or i'm missing an entire vowel
+	- (...)
+	- ben43 fæn32 gap pom lœ xap: (again) be my boyfriend
+	- m32, xap, pom1 ben32 fæn32 xun lœ xap, xun dœt24: alright i'll be your boyfriend, third
+	- m, pom1 tam31 lai di: hmm i want to ask you something
+	- xun lœng3 chåp pom lœng da32 då21 nai21 ya: when did you start liking me?
+	- dat21 fa214: from the first time we met / rooftop scene
+	- ta mai ya: why?
+	- gœt3... xun na42 lak2 di41 ya: because you're cute
+- ben43 fæn21 a tam a lai bang321 nia: so what can we do as boyfriends, wink wink
+	- nån32: sleep (???? omg wan calm down)
+- geng21 xap: fuck you're good at this
+- ni hai1 ba42 hå1 (?) me: have you done this (bottoming???) before
+	- sha2 sha24: slower!!
+
+(ep. 9 -> 0:24)
+- gu me tam41 jing21 lœ we, dœt: i really didn't do it, third!
+	- gu tam bai lœ gu ja dai lai: what good would it do me if i'd done it?
+	- mœng gœ la sai21 lai wan41: you want to hurt wan
+	- (...)
+	- gu lu24 lœ, hai41 båi21 xip31: oh i know who did it (showing the altercation video at the event)
+- gu me de ben xån2 båi31 xip21: i'm not the person who showed the video
+	- gu hå me de xån tam31: and i'm not the person who took it
+- ta me mi a lai ng jing, mœng sång xån nå hai gu du dai ba: if there's truly nothing, you don't mind if i check (??)
+- ta pom lu hai ben xån tam, pom jau lœn me heng i (?) sut le: if i learn who took the video, i will (...)
+- xun wat pi nai ben xån tam mai: do you think nine is the one who did it?
+- nång så211, wan beng31 e bang32, oke mai?: could you pass me wan (on the phone)? (?)
+### Dec 15
+(finish ep. 9)
+- due1 lå432?: 醒了? / did you wake up?
+- dœt32 ma song41 a?: ⅓送你来的? / did third drive you here?
+- kø322... pom gap dœt xåp1 gan32 xap: me and third are dating
+	- lœk42: *fantastic* (ironic) / of course
+- (voice catching) dyåp1 la45: we're cooked / it's so over
+- chœn41: (leave) now!!
+- mœng gœ lång21 båi21 di: you can post it (the video) if you want
+- niå5432, mei31 wan41: hey wan's (younger) sister! (??)
+- jep21 (or dyep / tsep) ba?: are you trying to start a fight? / are you going to pull my hair
+- gu gœ run32 dåt432, pi hå ma shue43 gu: i was assaulted
+	- a2345?? hai41 tam31, hai tam lai mœng: what?? who did it?
+	- gu3 tam21 wa hai tam2345: i'm asking who did it!!
+	- fæn32 kap i nai321: nai's fan club
+- pi put, pom hå1 lak3 åk21: put, can i quit (acting)
+- ngai21 mai24: are you sad / disappointed?
+- au32 yi41, au32 yi41: do it again, do it again / one more, one more (kiss)
+	- hå21 yik41, hå21 yik41
+- pom lak3 xun2 na: i like you
+	- pom mœ gœ lak xun mœn gan24: i like you too
+	- lau24 lœng ga (?) dœt32: let's stop dating (??)
+### Dec 16
+(ep. 10)
+- (i don't understand a word of what's happening but it seems silly)
+- på lu luk wat, luk me de tam21: i know that you didn't do it son
+- (...) mœng1 gap3 gu21, sång xån32, me mi xån øn21: just you and me, nobody else
+- yu32 lå114, yu322 kå3 ma32 da lœi24, yu32 xau42 ma di: who is this, who is here (knocking on my door)?
+- gœ3 lai høn42 a pi: what's the issue / what's up with nai?
+	- nai gœt21 løng41 a, lyo21, gu bai gån: nine is panicking, wait for me, i'm going there
+- ha lo21, e bi yu, mœng yu nai, tam lai nia: hey mew, where are you and what are you up to
+	- gam3 lang2 ja gin32 hau432: i'm eating lunch rn
+	- gin ti4 nai?: eat where
+	- ti3 hång32 e: at my place
+- pom ma3 hæ1 wan nœ xap, wan yu ti ni me xap?: i've come here to see wan, is he here?
+	- me43 yu21: he isn't here
+	- pom dit3 då21 wan me dai le a xap, bai li xån lå wi yu gå må wa me yu, (...): (maybe asking them to forward a message to wan?) 
+- pom a lang ja påt21 kip32: i was about to post the clip
+	- yak tam na24: what are you doing (??)
+- pom yu me dai la mœn2 me mi xun na: i can't live without you (??)
+- fæ shœn4 wik ti mi lan21: fashion week in milan
+	- bæn21 xån fœm lœ1 nœ3 nai21: is confirmed for you nine
+	- si2 li3 idyllic lie... kån fœm he nai len32 båt3 nam21 le si sat i sam2345: the series idyllic lie has confirmed to have nine play the role of (...)
+- hen me lån1 yu dai ba do a xap, a ne hå nång nai lœ bau xap: someone gave me this card earlier and asked me to give it to nine
+- ngång21... pi ngång lœi: i'm confused / i think i must have heard wrong
+- å, nang32 lai xap: oh, please sit
+- pi me ne jai wat, nång lu leu yang1 wan nai ya, hau2 de3 len32 idyllic lies lå na: i'm sure you're aware that nine is to play in idyllic lies?
+- xun ben hai a: who are you?
+	- shan2 chøp3 la21, shan2 gang33 shue42 wan41 yu: i'm (??), i'm trying to help wan
+	- chue42 wan41?: help wan?
+	- wan41 høe21 shue shœn1 a3 wai24: wan once helped me feel better when i was feeling bad
+	- lå då3 nia21, shœn a gång4 shue43 hau32: so i want to help him back
+	- (...)
+	- ti3 nai21: where?
+	- NPY
+- la ma hue21 gin3 gån31 di gua41 me?: should we sit down and have a talk (ominous)
+- lau... hå3 jai21 wat dœt ben pøn gap nai mœng3 dai21 sa3 mœ21 rien31: i've heard that you've been friends with nine since high school
+- pom21 påm322: i still have (the video) (??)
+- pom me i lai e hue yu xun, pom gap be dai la: i don't have anything to discuss with you, i'm leaving 
+- nain ben xån tam e pi dång3 åk bai: nine is the person who made me walk away from an acting career (??)
+
+(ep. 11 -> 0:18)
+- pom lu xun ja pud a lai: i know what you're about to say
+- pom ja be hue gap (? sounded a bit like "ya") pi nai gån: i want to talk to nai first
+- håt hot pi pit21: apologize to pit
+### Dec 18
+(ep. 11 -> 0:33)
+- (didn't take notes because i was just on my phone)
+### Dec 19
+(finish ep. 11)
+- ben2 xåm32 ti3222 (...): i'm a person who (...)
+- mœn me shai xuam32 jing21: but that is not the truth (??)
+	- wan mi pom mi xip lak tan21: we have a clip which proves (??)
+	- (...)
+	- guå wan me be xån pak nai dåk nam: that wan is not the person who pushed nai into the water
+	- (...)
+	- ben he gan32 lang jai ti nai dåk nam be lau xap: nine jumped into the water himself (??)
+	- me mi hai lu wat xip ni tuk (...) dai ngai, da wå ni la lu lœ xap: we don't know who took the clip, but we know who spread it (??) 
+	- (...)
+	- pom me lak tam bœm3 dœm31 xap: i don't like long introductions / i like to cut straight to the chase
+	- e dœt mœ (?) mi xip då3 ni4 dåk nam: third has a clip of me falling into the water
+- na kån xån nang25, gå hø nai nå pa nat: that person i've been talking about is none other than nine
+- ta mai mœng tam bep42 ni32: why would you do this?
+- ta mai xun mi41 dong3 ni24?: why are you here?
+	- (...)
+	- men dyåp21 a nå wan: it's all over wan
+	- xun lu ba, ti pom me yu dong ni... hå32 pi nai hå2 ja3 dåk21 dœk2: you know, if i hadn't been here... pi nai might have fallen / jumped from the roof
+
+(ep. 12 -> 0:57)
+- (...) bai42 hyæ31 si1 ri41: (i wanted to invite you to) try out for a series
+- hæ33 pan21: five hundred
+	- bæt322 pan31: eight hundred
+	- mœn42 nœng32 påm1 on41: fine, then one thousand?
+	- dai pi, da pi dong sa gen21 gån na: okay fine, but you need to scan first
+- pi4 pit32 xa, no hå put lai nit mœn ben me xa?: pi pit, could i have a word with you / i have something to say
+	- (...)
+	- gu2 kå1 la32 åk21: i'm quitting
+- hå2 be4 tai1 luk34 lå21 na: you can go take pictures!
+	- pi ja be å bai shœ gap båt1 hain32, gen e?: i'm going to get your bib and the script
+	- bai214, xam2 dai41: go it'll be fine
+	- (later) ah, bai3 shø31: ah, here's your bib / sticker
+	- ah, ni43 båt21: and here's the script
+- mœng... ma4 hæ31 lå1?: you came to audition?
+	- œ43222 di pøn41, gu2 yak1 ben1 da33 la322
+- nång32 ze31 mi2 mo1 le yang41?: do you have a managing company yet?
+- (later) lång3 je31 nœ xap
+	- (okay atp i think it's basically confirmed that z and j are the same phoneme)
+- rå23 ma4 kæs42 båt2 win11, shai me xap?: you're here to audition for the role of win, is that right?
+	- (...)
+	- påm24 leu24: get ready
+- måk322 he4 pom22, fang3 gap4 pom22: (still no idea what that means)
+	- yu42 gap3 pom11: be with me
+	- (...)
+	- ngan xun ma len41 gap pom: then come act with me
+- beng42 gai2 bang41: how did it go?
+- wan41, pom2 hå3 hue1 dœng3 (?) nœ2?: wan, can i chat with you for a bit?
+- xåp xun i pa wan gap ma41 pom nœ xap pi shœ41: thank you for bringing wan here today pi shœ
+	- pi shœ gap bai gån le xap, lyo2 me song21 wan42 leng2: feel free to leave first! i'll take wan home
+- pom di jai21 na, ti xun ma41 wa nia: i'm happy you came (to the audition)
+	- pom di jai a, le je xun mœng an: i was glad to see you
+- pom hå len43 då3 mai21 gap xun dai me?: can i play (??) with you?
+	- pom ben sa3 seng21 na: but i'm a sa saeng
+- wan, pom lang24 xun3 lœ wan!: wan, i love you!
+- pom2 hå1 jip32 (?) xun mai na?: can i kiss you / date you / marry you?
+	- jip21 pom1 lœ, me meng ai na: you can, nobody is stopping you (??)
+	- pom ja3 jip32 xun32, bæ21 me dyåp3 (goes on for a while): ???
+- pom hæ3 sip21 ma1: i'll stay for 10
+	- oke, sip3 mæ32 di31: okay 10 minutes (?) (lol)
+	- sip21, gau41, bæt32, dyet3, håk3(2), (fast) hæ41 si10 sam11 sång11 nœng32 son323, gu be la: 10, 9, ... 1, 0, i'm leaving
+- cast lak3 kång114, mr fanboy nia, pa4 ek21 dong3 ben1 dœt32, la na42 ek21 dong3 ben1 wan41 xap: pa ek (?) has to be played by third and la na eng (??) has to be wan
+	- (i bet that ek = eng as well...)
+- a lu kæ43 han41 me?: do you know if you got casted?
+	- me lu, pi shø me de båk: shø hasn't told me yet
+	- la mœng a, kæ43 pan31 me?: how about you?
+- yang31, gu mi yik21: wait, i have something else
+	- gu hi mi yik21: one more thing
+- ai je hæ42 pan3211: jay got cast!!
+- sak41 båk21 wan ne na, wa pu ni lœ be zœ21 pu43 zat21 gan1, tå wan kæst42 han54321!!: tell you brother that the production team just called me (??), and he got the role!
+- geng21 ma4321: well done!!
+- lu shai me, wa dong tam a lai: you know what we need to do right now?
+	- driem42 dua ben2 da33 ra322... (air quotes) yi31 krang32345: celebrate you becoming an actor "a second time" (??)
+- ni41 nång3 bang41: this is bang
+	- shi4 bang31 shai mai?: your name is bang right?
+- håi, luk men nang di3 di32, wan41!: gosh can you sit properly wan?
+- pom me gu32 a: i don't mind
+	- gu33 gu32 a1
+- mæ41 hom yak jœ32 xun31 a: my mom wants to meet you
+- hom1 båk21 mæ41 yå ne, wa xun ben fæn322 hom1
+- låp2 (or lap) li di241: answer me (an actual yes not just a "mm")
+- sœ21 pai3222222: surprise!!
+- pi wan mœ yang me dø32 lœi25: pi wan hasn't woken up yet
+- då21 pom mak234, såei me?: look at my hair, isn't it pretty
+	- luk3 sa21 på41, såei sa mœ24 lœ, såei32 de4 mæ41: she's my daughter, of course she's pretty, look at her mom (wink wink)
+- bœng43 ma41 å: did you just come in (LMAO)
+	- bœng42 ma31 xap: yes i did
+- ken43 yin jing21 la luk, sø gœn geng ga sal31 la luk31: you're very lightly dressed huh, just shirt, pants and shoes (?)
+	- la ta mai... huå35 fu51 ha la nan na: but why is your hair so messed up?
+	- œ... pom lip41: uhh i was exercising (?)
+- a, dœt, wang3 ngai3 pøn41: oh hey third, how is it going friend!
+- œ, pi dœt tam21 lai1 si41, jip32 pi wan41 di1 lå: third, i wanted to ask, what are you to wan?
+	- ben fæn32 ga lœ xap: i'm his boyfriend
+	- (...)
+	- åi, på ja3 du21 ta mai nia: hey, why are you shouting dad?
+	- la på ja lu24 leng41 ai, wa ja me tam e lu42 på41 lång hai41: why did you think it was okay to date my son without my permission?
+- kå1 hui322, dui nåi1 za dai mai ya: could we talk for a bit?
+- mæ xun i mœn xun le na: your mom similar to you
+	- jing2 å, da nai1: really? how so?
+	- (...)
+	- næg32 lak3: she's cute
+	- bæ hom na lak a: so i'm cute huh?
+
+(finish)
+- sai114: we're running late
+
+(back to bad buddy / 两小无拆, ep. 8 -> 0:28)
+- ni xap, xun ba21 la gun32: here's your breakfast
+- gu hå ben la wan hen2 le me: could you get my reward?
+	- la3 wan3 le21: what reward?
+	- lå2 wan3 yai: the reward is coming
+	- me mœn deng21 a: please not like this 😭
+- lyo21 di4321, lyum21 (or løm, lüm) lai bau41: wait, you're forgetting something
+	- lyum lai wa? mai ya, hu1 fang1 yu ni
+- da3 dyap21 me dyap21???: are you holding my hand or not?!!
+- gåt32: and then... / after that
+- pi hå len sam hæ: could i have the 35mm lens?
+	- a ni25?: is it this one?
+	- ni mœn hæ43 sip32: that one is 50mm!
+### Dec 20
+(ep. 8)
+- ha lo, mœng, hue dai ba?: hi (on the phone), is now a good time?
+	- (...)
+	- mi lai bau41?: is something wrong?
+- yak21 gåt1 a: i want a hug
+	- gå yi gi mœn41: hug from behind!
+	- di13 hin3 mai: are you satisfied?
+	- di24 hin4 mæk41 le ya
+- rap32 na25: i'm throwing it! / ready to catch?
+- mi3354: it's right there!
+- ne yim dak xit he gu du21 ne di: could you smile with your eyes closed for me? (??)
+	- ki22 lyak3: is that the type of smile you wanted?
+	- nn, ki2 la: yes that was the correct one
+- håt2 sœ41 a mai nia? (approximate): why did you remove your shirt?
+	- sœ nmen32 na: it's dirty (??)
+- e25, hai ben fæn hai na?: wait who's whose boyfriend??
+- sai sœ le lau, me nau41 nga wa?: put on your shirt, aren't you cold?
+
+(ep. 9)
+- sien21 ban32 ba: can you hear plan?
+- (omg can't they hear)
+- xåp xun du4 xån32 mæk nœ xap: thank you so much everyone!
+- (why is he apologizing, that dude just outed him in front of a crowd 😭)
+	- why is everyone so unreasonable
+	- okay actually maybe i'm the one who's misreading the situation and being gay isn't a big deal
+- hai en wan1 jang3: who's holding my hand?
+	- gu sang41 wan nåi23 lœ nœ: i guess it has to be me (??)
+- huå! å hau! hu! huå!: head (or hair)! knees! ears! head!
+	- lai44! xøn42!: shoulders! ground!
+- mœng song lip man he gu la me nia: what are you giving me lipstick for?
+	- lip3 man4 a lai, ya dom25, mu jak ba nia?: what do you mean lipstick? this is an inhaler! are you dumb?
+- shåp jing le ba shåt: do you like him for real or is it a joke?
+	- me de bai shåt25: i'm not joking around!
+- da, da le na gå shåp ying a: but he used to like ying previously
+- dak3 pam42: i'm cleaning the dishes
+- xøng32 e?: you were making out?
+- de hia dø32 meng31: (if he doesn't want it) i'll have the drink!
+- hu mœng len hi a lai gan nia: (rugby coach) what the heck is this playing?
+- ta mœng me yak len gap gu, mœng me dång (or dong) len gœ dai: if you don't want to play with me you don't have to play!
+- hai nåi di: can you give me a massage?
+	- dong gan33 lang25: (could you massage me) on the upper back?
+- ben ngai bang mœng, lep låi di me: hey how is it going, did the misunderstanding get cleared? / how did it go, is it all done?
+	- lep låi di ne: yup, all cleared up
+- ben43 ngai2 bang41 mœng: are you feeling better
+- køn21 a di41: give me a kiss (?)
+
+(ep. 10 -> 0:53)
+- nœng32 (?) son21 bæ42... hång ni42 ba: (something)08, it's that room dad!
+- man ma41 ta4 mai41: why did he come (to your hospital room)?
+- hø321, mak git21, zœ32 pi ban (...) be jå hång: we just saw ban coming out of your room
+- da shåk322, di dit pøn ban mi lak tan gån jång bi da: but fortunately ban's friend had security footage showing the guy with the gun
+	- man gœ lœi, ke a ma chue pat a: he helped me big time 
+	- (...)
+	- man2 nen4 a shue?: he helped you? 
+- pat me låi25 ya fang la: pat didn't have to be arrested (thanks to you)
+	- xåp chai na: thanks
+- gin ba mi32 na4, gœ dång giå24 sam1 duå33: his favorite food is giå sam duå
+- me de hin32 lai wa: i didn't hear anything
+	- mi hai de yin ba?: did anyone hear anything?
+	- (possible "see" and "hear" are the same verb?)
+- gu1 liang33 (?): (presenting a drink that doesn't really seem to be a beer)
+- œ, me di sang21 nœ xap: uh i don't think we ordered this
+	- på di wa mi xån hå sang wei hai xap, da hå ham båk wa ben xai xap: someone ordered this cake for you, but i'm not allowed to say who it is
+- må11 ya mœng?: is it healed?
+	- må114: yup!
+	- da må1 ha båk wat, we la32 dœn211, da dång mi xån bai hång21 e gai xit an, hai fæn chue be hång dœi nœng ne: but the doctor said that when it comes to getting up someone needs to come to my place to help me, maybe a boyfriend could help me do that (lol)
+- pa41 ma hai3 pi ying så1 tai lup ha: i'm here for ying to teach me how to take pictures
+- ta mai a, pøn ban, ja jip21 nång a lå?: why, friend of ban's, are you planning to pursue my little sister?
+- gœ fæn ngai251, mi32 lœ yang: a bf/gf!! do you have one yet?
+	- yang42 xa, da wa xån chåp a, mi3223
+	- hai gan na3555, xån nan na: 誰かしら、その方〜
+	- hai gan na?
+- ta mœng yak lu, nak buk (approximate) be tam xåm41, lu be?: if you want to know (what ban chose as his major?) you can go ask the guy, you know?
+- mœng ya mi yut21 len41 di?: can you stop playing around?
+	- mai, gu me de len! ni ya: i'm not joking, look at this!
+- (...) bi21 sång han hæ42 låi sam sip dyet: year 2537
+	- (would be ~30 years in the past based on the previous year i saw)
+	- LOL i'm sorry i thought you were 10x more sensitive to money than you actually were wan
+- hai41 nia?: who are you?
+	- pu pat nie hu352, jam2 me dai å?: teacher it's me, pat, you don't remember me?
+	- jam3 dai yu leu251!: of course i remember
+	- (...) jam me dai deng ai lå: you caused me so much trouble, how could i not remember?
+- pom lu ma wat, mæ hom gap ba pat œ xap, hœe lien21 lœ gan ti ni: (...) my mom and pat's dad were students here
+- låu peng gu å hå gu yang?: you're playing my song, have you asked me for permission yet?
+- mi au lå, gu lœ32 lau: i don't wanna (play the guitar), i quit
+- håt yau wai pi: the director wants / is ready to speak to you
+- hu hå da lu jak mæ pom me xap? shyøt32 disaya: do you remember my mom? her name is disaya
+- hia32: older brother?
+- a ya shåp luk ban nœn dai, pa shåp hai gœ dai lå ba?: if i can like ban, you're allowed like anyone you like (lol)

@@ -244,6 +244,7 @@ start of ep. 5
 - naa31 me lap4 lœ xun3?: are you done sleeping?
 	- **naa31**: done/finished (previously noted as ne42, maybe i'm getting it wrong)
 	- **lap4**: sleep
+
 (start 数到十就亲亲你, ep. 1 till 0:11)
 - e43 hin214?: ~~why are you here?~~ nope that's the guy's name
 - dai41 le xap: fiiiine
@@ -550,9 +551,9 @@ start of ep. 5
 ### May 13
 (love in the air ep. 1 till 0:12)
 - omg this is a biker drama
-- omg is this the top from love sea 🤩
+- omg is this the 攻 from love sea 🤩
 - wow that's a heck of a way to meet your love interest
-- omg and is that the bottom from love sea???
+- omg and is that the 受 from love sea???
 ### May 19
 (ep. 1 till 0:36)
 - to som xan na, pi payu xot long21 maaaa: and the most important is payu is so cool/handsome
@@ -1128,7 +1129,7 @@ start of ep. 5
 - hœngan... fan3 di25 lœ xap, nong de: well then... goodnight, day
 - (of COURSE he was fucking sleeping, no one can stay asleep when their fucking nose is pinched lmao)
 - nœng3 sha5 momg52 ha5 sup sam212345: fuck yes another running time
-	- ... but compared to "ye234543, se41 jep hok4 jœ (?) sång1 nøng432" nothing makes sense lmao
+	- ... but compared to the previous one nothing makes sense lmao
 	- well i heard this one much more clearly so let's go with this one
 	- maybe 10.3 ??? i'm so fucking confused
 - shai4 dai51, shai4 dai51: well done, well done (about running fast)
@@ -1251,6 +1252,7 @@ start of ep. 5
 - xap xun mæ lœ pi: thank you so much unc!
 	- me pø4 n xap: no problem!
 - a mång3 gån4 nœ xap: ~~one in landscape mode~~
+	- *edit 2026-12-25: probably "look this way"*
 	- nœng44 sång223 sam11(3): 1, 2, 3 (quickly)
 		- direct evidence of sandhi!!!
 	- a huai1 lung4 nah5: and ~~one in portrait mode~~ just another one
@@ -1659,7 +1661,6 @@ start of ep. 5
 	- *edit: maybe "if i'm always with you, i won't learn to be independent"*
 
 (until end of ep. 11)
-- sœn3 ya25 lœ nœ?: pink promise?
 - nam nang25 e3: the water is warm!
 - pi hån41 lak3 de32 le na, lu24 ba: i really love you, you know that?
 - pong1 gœt44 xod4 lak3 pi41 leu24: i also really love you
@@ -1792,6 +1793,7 @@ start of ep. 5
 - de43 mång32 hen21 la pi: i can see!!
 	- harder to conclude something though because i'm not super confident about the tone of hen and i have no idea about mång
 	- (and i'm not super sure about those numbers i kept hearing one possibility and the other lol)
+	- *edit 2026-12-25: it was basically 看(得)见*
 - de43 hen21 na41 pi sa chat sak ti32: i can finally see how handsome you are
 - på, mæ, pi long25, ni4 de32, fæm32 pong1 eng41: dad, mom, big sis, this is day, my boyfriend
 - mai, ha nun me shåp gin3 pat432: no i don't like eating that/carrots (??)
@@ -2328,6 +2330,8 @@ start of ep. 5
 - lång2 len41 du: let's play / get in character for a bit
 	- pom1 påm23 le: i'm ready
 - mång32 he4 pom21, sang3 (or fang2?) hai5 pom, yu43 gap4 pom32: (talking about how to act in a scene together) listen to me, learn from me (??), be with me
+	- *edit 2026-12-25: it was "look at me, listen to me, be with me"*
+		- in retrospect i could have made a better guess lol
 ### Dec 1
 (ep. 4 up to 0:36)
 - wan, a ni xåt4 (or xoåt? lol) di21 a
@@ -2456,12 +2460,12 @@ start of ep. 5
 - len43 di21 na lau41: you acted well
 	- pul42 le ba la: because of your teaching? (??)
 - na41 lak: cute
-- mœng gap gu, må3 (probably mång3) hue21 ga ni klia41: could we have a frank discussion?
+- mœng gap gu, må3 ~~(probably mång3)~~ hue21 ga ni klia41: could we have a frank discussion?
 - gu kea41 luk xam3 jing21 a: i honestly care about you
 - e len ji tai21 wai25: renji caught it on camera (?)
 - hue gap3 le2 me25, ma31 la: will you talk to him now? come on
 - mœng gåp båi31: you let go of me
-	- mång båi duai51: you let go!!
+	- mœng båi duai51: you let go!!
 - mœng ja pu41 la ga put41: say what you have to say (and be done with it)
 - ku2 xap, ya3 pom shuei41 xap: teacher, i can help you / do you want me to help you (carry the bags)?
 	- (...)
@@ -2486,7 +2490,7 @@ start of ep. 5
 	- chang114 e, na42 lak2 ba: an elehant, it's cute isn't it?
 	- da xun na lak mœn chang a: you're as cute as an elephant (???)
 	- wat41 lœi21: go back to drawing!!
-- ni42, dœt32 xap, ben pøn42 na sa4 deng21, len mœn pø ying le si li ti wan len lue: this is third, he's a new friend , he plays in the same series i play in
+- ni42, dœt32 xap, ben pøn42 na sa4 deng21, len mœn pø ying le si li ti wan len lue: this is third, he's a new friend, he plays in the same series i play in
 - lå4321: he's handsome
 - gin le me yang luk?: have you eaten yet son?
 	- yang42 le xap: not yet!
@@ -2869,3 +2873,175 @@ start of ep. 5
 - hu hå da lu jak mæ pom me xap? shyøt32 disaya: do you remember my mom? her name is disaya
 - hia32: older brother?
 - a ya shåp luk ban nœn dai, pa shåp hai gœ dai lå ba?: if i can like ban, you're allowed like anyone you like (lol)
+### Dec 21
+(finish ep. 10)
+- ta mai a mæ, tu xån yak lu xuan jing me shai å: why mom, you wanted to know the truth didn't you?
+
+(ep. 11 -> 0:25)
+- gu håt hot hen32 ba gu lœ na: i'm sorry about my dad
+	- mœng me de pi21 sa nåi: you didn't do anything wrong
+- dang21 lœ: your turn (to throw your SIM card to the sea)
+- mœng xam1 le?: why are you laughing?
+- shi ya, mœng kit32 wat, gu me lu jak mœng jing å wa: bro, you thought i didn't know you well enough (to guess that you didn't throw it for real)?
+- (is there any indication by now that k, x, h are different phonemes in any way?)
+- ång i me? la wa len gem32 ngan: how about this? let's play game then
+	- xai put tin lœng ti ban33 gån31 xån lan pe211: whoever (...) first loses
+- len41 gu fang21 a peng41 di: play a song for me!
+	- ohhhhh "fang21" being "listen" would make so much sense
+	- basically "唱一首歌给我听"
+	- and hu fang = écouteurs?
+- na25 xap, na24 ben mæ ju ni ya shai me xap?: ma'am, you're junior's mom right?
+
+(ep. 11)
+- lyo gu pa be si41: (shows bike keys) i'll take you there!
+- jån25: cheers 
+- mœng shåp gu pa24 le1: what do you like about me?
+	- mœng ga21: you're (insert double-edged compliment)
+- ta mai shåp gu?: why do you like me?
+	- xuam yœng25 mang25: (idk what that means but makes me think that xuam is an adverb)
+	- (...)
+	- ja gin32 gœ yœ25, ja nån32 gœ yœ25, ja xi322 gœ yœn yœ25: i want to eat together, sleep together, (...) together too (?)
+	- (...)
+	- di2 di23 gœ yœ, lai23 lai21 nia, hot32 yœ, du32 le11 gan yœ, ben huang32 gan yœ, kit tøn men gan yœ: (...) watch the sea with you, (...)
+### Dec 22
+(ep. 12, end)
+-  ta yœng i24, luk43 mœng32 gap luk43 man32, ga dong kien21 gap dåp11 lå wa: in the future, your children and his children will also have to hate each other?
+	- wow first confirmed 3rd person pronoun :o
+- mång32 gåm42 pi piyu: look towards pi piyu (who will take the picture)
+- wai32 (?), gån21, pa21, ying24: (listing names)
+- me løm31 la na: i'm not forgetting anything
+- pa gu be ha21 le gin33 (...): take me to a bar (?)
+- put xam jing a, mœng sång xån geng21 a jing ba nia: to be honest you guys look cute together
+- a bi42 na: catch! (the tin can telephone)
+- gu shø422 a lai: what's my name
+	- pat: pat
+	- tu25 (or maybe tut): wrong answer
+### Dec 24
+(coming back to lovely writer / 数到十就亲亲你, finish ep. 9)
+- sin gau rap3 sip2, kat nœng, tek nœng: scene 9/10, cut 1, take 1
+- (oh dear i had forgotten how annoying this show is)
+- rau241, glån41, and action: roll sound, roll camera, and action
+- gu rak mœng: i love you
+	- gu mi he mœng xån dio: i'll be at your side (?)
+	- gu me de put len, gu put jing jing: i'm not saying it lightly/playfully, i'm being serious
+- pi jin xiet œi me xap: do you hate me?
+	- pi me de gliet21 a: i don't
+	- ta pi gliet21 ja ma dœn21 œi bep ni ta mai?: if i hated you why would i still be here talking with you? (?? doesn't seem right)
+- hå jip jep lœ xap, pom lak xun jin dåi21: i don't mind getting hurt because i love it when you hit me (?? lmao)
+- bien21 ma lam nia!: you're too close (and naked)!
+- ni, me bø41, yu ga hång32 duk wan41 na: you don't mind sharing a place with me?
+	- ta bø a ga åk pøn ban gœ dai!: if you mind then you could totally move out into your own place?
+	- me bø lœ xap, pom yak yu gap jin mak wa, yu ti nai gœ dai, tam a lai gœ dai, kå3 he de yup21 (= yu gap?) jin, pom me bø lœ xap: i don't mind, really want to be with you, no matter where we are or what we do, as long as i'm with you, i don't mind
+	- (...)
+	- gu gå me bø41: i also don't mind
+- ång42 i25, mœng be sai sœ pa41 gån: quick, go put on a shirt
+- mæ tong3 ma32 (?) ta mai me lap: why didn't you answer the phone?
+- gœ mæ41 me yåp båk gua ni ha ba ja ma31: but you didn't tell me in advance that you would come (?)
+	- ta båk gån, lå gå ta rie gå surprise lå: if i told you first it wouldn't be a surprise would it?
+- xap, ti ni sa luk21 gua: yes, here is nice
+- (...) gin due41 gan33, nån due gan, len due gan, shai me ha pi: (they used to) eat together, sleep together, play together, am i right?
+- jin me de put len lå xap, lau3 sång xån xåp3 ben21 jin jing: gene wasn't joking we're really together
+- lyo gu då nam ai: let me pour everyone some water / let me get some water
+- på xap, da pom gap jin me de tam a lai pit31 a: but dad, me and gene didn't do anything wrong!
+- jin lu lœ, å på gap mæ lap me dai de (?) jin ben ge31: i know that you and mom don't like that i'm gay
+	- (...)
+	- på41 lœng2 giet21 ge41: dad you hate gay ppl?
+	- chue me dai: but i can't help it
+	- (...)
+	- da jin me yak tam yang ngan yœ: but i don't want to do things that way
+
+(nvm i think it's not worth it and they're not even showing the cute straight couple)
+
+(ehhhhhh ep. 10 -> 0:25)
+- jing jing, gu mi lœng41 ya ja båkh wa: actually i have something to tell
+	- gu ben xån båk e sip gap e jin, hai båk på mæ lau eng a: i'm the one who told mom and dad about sip and jin (?? i don't think this is right)
+	- da gœt... gu me xit wa mœng ja ben bæp11 nia: but i didn't know that you were going to (...)
+	- (...)
+	- mæ gu lak e jin mæk44432: my mom likes gene a lot
+	- lak mæk mœn be luk chai41 hån ing le: likes him as if he were her son
+	- (...)
+	- mi a lai ne å, kå42 bai21: call me if anything comes up
+- tip2 cha33 gåp lœ luk: please have tea son (as part of a tea ceremony)
+	- (tip could *possibly* be dyap21?)
+- mæ gåp båk jai na, dån21 ti322, jin gap nap sip, ma båk mæ wat, luk sång xun ja xåp gan: i would accept (?) it if you and sip came to me and said you want to be together
+- mong ti4 lång21, chom21 cha33 ru si: your turn to make tea
+- kø di bang41 hau2345: is calling now fine?
+	- me be lai, gu hå3 dai: no problem i can call now
+- wat ta mai pom ben yang me mi fæn: (you might have wondered) why i've never had a boy/girlfriend
+	- ja båk wat på24 jin: are you going to say it was because of gene all along?
+- e sip gap ben luk hom1 på: you're my son!
+	- might be an explicit possessive particle?
+- mæ42 en21 gå rak nång jin mœn luk yik kun ning: i like gene like a son
+- luk41 na?: where's my son
+	- kång nån41 leu: he's sleeping in his rom
+	- låp, ni jin me de gin a lai bang lup la?: but doesn't that mean he hasn't eaten properly for dinner?
+	- båk wat me yim25: he said he wasn't hungry
+### Dec 25
+(finish ep. 10)
+- "luk" (son) is seemingly not from an "r" sound?
+- gin kam3 de4 yang32 xap: have you eaten breakfast yet?
+- kå ma le xap: you can come (in)
+- deng ai? hen na41 på41 lå ke tam na41 bæp ni le lå?: 怎么了? is seeing your own dad such a fright?
+	- ta mai me lom be gin kau41: why didn't you come down to eat breakfast? / why didn't you eat dinner yesterday?
+	- jin yang me hyu1 wa xap: i wasn't hungry yet
+	- yang mai hyu lu25 e yang me yak1 jø32 na41 på41: were you not hungry or did you not want to face your dad?
+	- jin, ga32 rap3 nap3 sip2 jing1 jing21 lœ: gene, do you love sip for real?
+	- på, ram ta mai a xap?: why do you ask dad?
+	- ge lu25 shai me, wat kuam2 rak24 nia (...): you know that true love (...) (?)
+	- (...)
+	- jin yak xåp gan nap sip jing jing nœ xap: i want to be with him for real
+	- (...) xåp3 gap2 nap sip, dü2 shai me?: (okay seems like "gan" was just "gap" all along?)
+- sa wat di xap long3 tip32: hi sir tip
+- mœng za tam ngai21?: 你打算怎么做?
+	- guessing ngai21 might be "how" completing the what/who/where/how big four interrogative words? :o
+		- just missing "when", but if it's anything like chinese there won't be a short word?
+- på21 dam3: give me a break, dam!
+- tifi, hå gen4 gån31: tiffy can we take a break
+- hå shat båk lång e, hå shat put jing jing a: can we talk? can we have a serious discussion?
+- (omg is he complaining about people always assuming he's gay)
+- tam a lai yu31 xap jin?: what are you doing gene?
+	- omg literally 你在做什么?
+	- i'm starting to seriously considering having all translations in mandarin lol
+- åhå, e fa eng21 men hot21 jing jing le wa, xai21 len41 gœ me lu: wow it looks like you scared him for real (in the show), nice acting!
+- mak32 na33 (or mæk næ) he pom nåi31 si31: could you put the hydrating mask on for me
+	- au41 de di: sure
+	- da pom au me di dong nai la: but i didn't say where (??)
+	- (...)
+	- au24, ga mæsk325 ma nia!: come here let's put on that mask
+- jin gå3 bai31 due na: you should go too!
+	- (why should i go)
+	- mœng tam ngai me shai å: you're plotting something aren't you (?)
+	- da pom gå me de tai21 ta wan dan (?) køn322 le na: ~~but it's hard for me to get excited (about doing series you're not in) (?)~~
+		- if you don't go with me i'll get so sad / frustrated / horny
+	- be dø3 gan21 na xap: can we go together?
+	- me yak len nam play å: i don't want to act in a (...) play (?)
+	- na na na, bai due gan na!: pretty please can we go together?
+	- (nvm i was totally wrong, they're going on vacation)
+- (omfg am i seriously inferring that they're comparing his d*** to an elephant's trunk? 😭)
+- mi21 bån44(3) me xap: is there (...) to go with it? (probably asking for a kiss or something stupid)
+	- me mi, gin eng21: there isn't, just eat
+- e sip, sai2 deng1 nia: sip, we're going to run late! / are you done getting dressed?
+- (oh gosh i had forgotten there's 12 whole episodes of this stuff)
+- œ21 me gi22 wang41 ai na? (?): you don't mind (me borrowing sip) right?
+	- åt25... blau31: hmm haven't
+- bien21 ta32 nœ xap: now put your hands behind your head / the surfboard
+- (make up artist:) mång32 le yu xam211, be lai lœ bau?: what are you looking at, is something wrong?
+	- ngan mång41 bon1 xa: then look forward!!
+	- ohhhhhh mång42 is "look" / 看
+- isolated syllables, while handwriting!!
+	- ga(t)3 shap24 pøn41 dai41 yik32, ha33 sa214 nang32 mai41 kåi41 sha tien25
+	- rak3 ga(t)3 dua33 eng21 pien323, shuœng41 lek41 sœn41 ai21 nit3
+- ba41! be le nam32 gan: alrighty, let's go to the sea
+- kim32 gan dai nie xap: did you put on sunscreen? / let's put on sunscreen first
+
+(ep. 11)
+- tai lu dø gan e di: can we take a picture together?
+	- (...)
+	- blau4332, gu yå song he ti ban43 du: please / no, i want to send it to my family
+	- mång21 gång41 li: look (up) at the phone!
+- (ok this was the last straw i'm quitting)
+
+(ticket to heaven ep. 1 -> 0:16)
+- dång wa sai21 lå sam2 dan2: you'll have to wear (the uniform) every day?
+	- de mœng sai1 hom gu ga gœ dai: but it's fine if you wear mine (?)
+	- ta hal lø a lai, båk gu ne25: let me know if anything comes up

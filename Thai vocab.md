@@ -26,7 +26,7 @@
 25. xåp2 xun24 (xap4): thank you
 26. gu32: i (informal)
 27. ni41: that / 那个 (also used in calling for attention)
-28. lai214: what
+28. (a) lai114: what
 29. e4: informal term of address
 30. lyok21: wait / hold on
 31. dyop21 (actually maybe dyop32?): kiss
@@ -37,11 +37,11 @@
 36. ta4 mai21: why?
 37. ja3 be4 nai21: where are you going?
 38. hai41: who
-39. yu42: be located
+39. yu42: 在  / be located / currently doing
 40. sep lau42: it's done
 41. håt1 hot32: apologize
 42. la4 pot ben32: play the role
-43. hång41: room (e.g. bedroom, hospital room)
+43. hång41 (<- kång): room (e.g. bedroom, hospital room)
 44. dyœ114: get / catch / find
 45. jing32: really / true
 46. wen41: glasses
@@ -50,7 +50,7 @@
 49. mœn31 dai24: step (stairs)
 50. sep4: painful
 51. nam25: water
-52. lu25: know
+52. lu25 (<- ru): know
 53. chåp43: to like (a person or a thing)
 54. yim25: smile
 55. me4 li24: jasmine
@@ -62,20 +62,20 @@
 61. eng31: (person) am here
 62. lap3 (or låp): answer (the phone or a question)
 63. yak21: want to (auxiliary)
-64. tam41: do (as in "what are you doing?"), make (as in make a guitar pick)
+64. tam21: do (as in "what are you doing?"), make (as in make a guitar pick)
 65. håm11(4): smell / smell good
 66. shuei41: help out
 67. hen21: see / be seen
 68. ba5: yes-no question marker
 69. pøn41: friend
-70. shøt32: name / my name is
+70. shø32: name / my name is
 71. gin32: eat / drink
 72. shai41: correct
 73. ja4 yen3: calm down
 74. deng41: dance
 75. beng41: be able to / be practiced in
 76. tai21 (luk3): take a picture
-77. tam21: ask a question
+77. tam21 (<- ram?): ask a question
 78. båk21: say / tell
 79. wat4: that (e.g. say *wat* [quote], called *wat* [name], thought *wat* [statement]) (conjunction)
 80. auk41 (or åk41): out / away / off / eliminated
@@ -83,7 +83,7 @@
 82. shi24 ya41: is that so? / shit, man
 83. pa41 (sometimes + bai41): bring / 带 (e.g. a blind person to a place)
 84. låp32: move (especially "out of the way")
-85. nån32: go to sleep
+85. nån32 (or nån41): go to sleep
 86. ta43: if
 87. au21: want (but *not* as an auxiliary, primarily in 不要!!)
 88. da3: but (conjunction)
@@ -102,132 +102,145 @@
 101. son32: zero
 102. xåp chai25: thanks (more informal)
 103. ti3: at (a location) (preposition)
+104. shi4: name / called
+105. løm32: forget (an object)
 ## Confirmed
 1. si21: emphasis (often command?) particle
 2. chan31: understand
 3. nia52: there
-4. lå42: over there?
+4. lå42: over there
 5. lau41: done
 6. geng21: nice (as in "nice person" but also "nicely done")
 7. xœn41: date / be into
-8. tot52: angry
-9. lœp3: car
-10. ben41: think
-11. ja gan42: see you later!
-12. lak3: love
-13. mæ41: enter / come in
-14. shi4: name/called
-15. hå lång25: may i (probably "hå" is the semantic core and the "lång" part is to make it more polite?)
-16. tong4 ha32: call on the phone
-17. hœ: let's (sentence-final particle, at least after bai)
-18. chåk3 chi42: ticklish
-19. dø32: month
-20. (...) a4 la1: since / it's been (duration)
-21. shyø52: hope / wish well
-22. jang4: 香 / yummy
-23. do(t)3: letter
-24. geng44: to prank/fool
-25. lep3 (or liep41) låi24: all done / fixed
-26. mot11: can we / can you (request)
-27. due51 (or duai): sentence-end particle indicating emotional emphasis or surprise
-28. lå21: stay in one place
-29. høng11: jealous
-30. lœi43: leg
-31. lu4 sœk31: sentir
-32. geng42: pants
-33. di25: confident particle / for sure!
-34. sø1: book
-35. ngai34: hi!
-36. xun24: 老公/老婆 (how you address your partner)
-37. nim43: soft
-38. bi432: year
-39. tong4 (or maybe dong4): hour (when saying times)
-40. ki4 mo21: what time
-41. pœn41: place/apartment
-42. sha na: win
-43. sa4 lum21: be honest / for real
-44. hå44: method / 方法
-45. hu1 fang42: earbuds
-46. peng21: song
-47. hu4: pronoun pluralizer
-48. dong4: all the time / continuously
-49. dåp3 mø42: applaud
-50. ba25: dad (alternative)
-51. hue21: talk
-52. bau41: no (but i have no idea what contexts it's used in...)
-53. håt3: take off (e.g. pants, mask)
-54. he4: pay
-55. bau21: backpack
-56. wai21: sick
-57. lœk4: all (e.g. "all good" / "all done") / always
-58. za: feminine sentence-end particle
-59. fak41: gift
-60. mæu41: cat
-61. wai25 (sometimes wai41??): holding up / okay
-62. ma21: dog
-63. dong32: left side
-64. leu41: right side
-65. ma41: start
-66. hå1: may
-67. nam35 håmg21: perfume (literally "water fragrant"??)
-68. ken43 i22 na25: 挂了 / i'm hanging up
-69. lœi25 (or lœi21): informal but friendly command (e.g. "grab a seat", "can you come help me"?)
-70. he41: to (e.g. send to, listen to) / indirect object marker (preposition)
-71. dong4: introduces a location / 在 (similar to yu41 but maybe a bit more like a preposition?)
-72. hø43: mean(ing)
-73. hång4 nam25: restroom / bathroom
-74. hau1: smoke a cigarette
-75. pak3: push (e.g. into the water)
-76. dåp21: speak
-77. hå2: get (as in "fetch" but also "understand")
-78. xuam32 jing21: honestly / frankly / truly
-79. dåk1: fall into (e.g. the water)
-80. gan42: particle indicating proposal or soft request / 吧
-81. båi32: let go
-82. ang1: for asking or answering where something is (preposition)
-83. wat41: draw
-84. hång1 di41 (or di32): delicious
-85. leng42 ai21: since when? (feigning outrage)
-86. gap41: leave
-87. mœn32: as ... as / too
-88. ne32 jai21: sure / certain
-89. geng21 jang3: you're the best!
-90. kœn114: needy / touchy / hungry for a kiss
-91. xåp1: date / be entangled
-92. båi21: show a video / 放 / post? (maybe related to the other båi)
-93. dyåp21: 完 / over (in either a good or bad way)
-94. pan41: thousand
-95. dong3: have to / 得 (auxiliary)
-96. båt1: role / lines
-97. hæ41 / kæ41: audition for a role / cast
-98. da3 la32: actor
-99. yut21: stop
-100. on41: pay
-101. ben21: to be (+noun)
-102. døn32: get up
-103. pak31: vegetables (or maybe some specific vegetable?)
-104. sai114: late (as in "running late")
-105. dyap21: catch / take (someone's hand)
-106. mæk41: very (as in "thank you very much", "very satisfied")
-107. påm25: be / get ready
-108. gåt21: hug
-109. huå32: head / hair
-110. xøn3 (or xün): floor
-111. sha2 sha24: slowly
-112. gan3 hai21 jai31: hold one's breath
-113. dom25: inhale
-114. song41: 送 / send (e.g. a message) / drive someone somewhere / give a gift
-115. hai25 nåi32 (approximate): give a massage
-116. yim21: 开心 / be satisfied
-117. sang21: order
-118. jip21: court
-119. låi25: hundred
-120. bi32: year
-121. hu32: (high school) teacher (pronoun)
-122. rien41 / lien41: high school student
-123. ja3: indicates intention / going to / 要
-124. lœ32: quit / break up
-125. jam2 dai41: remember
+8. lœp3: car
+9. lak3 (<- rak): love
+10. hå lång25: may i (probably "hå" is the semantic core and the "lång" part is to make it more polite?)
+11. tong4 ha32: call on the phone
+12. hœ: let's (sentence-final particle, at least after bai)
+13. chåk3 chi42: ticklish
+14. dø32: month
+15. (...) a4 la1: since / it's been (duration)
+16. shyø52: hope / wish well
+17. jang4: 香 / yummy
+18. do(t)3: letter
+19. geng44: to prank/fool
+20. lep3 (or liep41) låi24: all done / fixed
+21. mot11: can we / can you (request)
+22. due51 (or duai): sentence-end particle indicating emotional emphasis or surprise
+23. lå21: stay in one place
+24. høng11: jealous
+25. lœi43: leg
+26. lu4 sœk31: sentir
+27. geng42: pants
+28. di25: confident particle / for sure!
+29. sø1: book
+30. ngai34: hi!
+31. xun24: 老公/老婆 (how you address your partner)
+32. nim43: soft
+33. bi432: year
+34. tong4 (or maybe dong4): hour (when saying times)
+35. ki4 mo21: what time
+36. pœn41: place/apartment
+37. sha na: win
+38. sa4 lum21: be honest / for real
+39. hå44: method / 方法
+40. hu1 fang42: earbuds
+41. peng21: song
+42. hu4: pronoun pluralizer
+43. dong4: all the time / continuously
+44. dåp3 mø42: applaud
+45. ba25: dad (alternative)
+46. hue21: talk
+47. bau41 (sometimes blau41?): no (but i have no idea what contexts it's used in...)
+48. håt3: take off (e.g. pants, mask)
+49. he4: pay
+50. bau21: backpack
+51. wai21: sick
+52. lœk4: all (e.g. "all good" / "all done") / always
+53. za: feminine sentence-end particle
+54. fak41: gift
+55. mæu41: cat
+56. wai25 (sometimes wai41??): holding up / okay
+57. ma21: dog
+58. dong32: left side
+59. leu41: right side
+60. ma41: start
+61. hå1: may
+62. nam35 håmg21: perfume (literally "water fragrant"??)
+63. ken43 i22 na25: 挂了 / i'm hanging up
+64. lœi25 (or lœi21): informal but friendly command (e.g. "grab a seat", "can you come help me"?)
+65. he41: to (e.g. send to, listen to) / indirect object marker (preposition)
+66. dong4 (or dång32): introduces a location / 在 (similar to yu41 but maybe a bit more like a preposition?)
+67. hø43: mean(ing)
+68. hång4 nam25: restroom / bathroom
+69. hau1: smoke a cigarette
+70. pak3: push (e.g. into the water)
+71. dåp21: speak
+72. hå2: get (as in "fetch" but also "understand")
+73. xuam32 jing21: honestly / frankly / truly / truth
+74. dåk1: fall into (e.g. the water)
+75. gan42: particle indicating proposal or soft request / 吧
+76. båi32: let go
+77. ang1: for asking or answering where something is (preposition)
+78. wat41: draw
+79. hång1 di41 (or di32): delicious
+80. leng42 ai21: since when? (feigning outrage)
+81. gap21: leave
+82. mœn32: as ... as / too
+83. ne32 jai21: sure / certain
+84. geng21 jang3: you're the best!
+85. kœn114: needy / touchy / hungry for a kiss
+86. xåp1: date / be entangled
+87. båi21: show a video / 放 / post? (maybe related to the other båi)
+88. dyåp21: 完 / over (in either a good or bad way)
+89. pan41: thousand
+90. dong3: have to / 得 (auxiliary)
+91. båt1: role / lines
+92. hæ41 / kæ41: audition for a role / cast
+93. da3 la32: actor
+94. yut21: stop
+95. on41: pay
+96. ben21: to be (+noun)
+97. døn32: get up
+98. pak31: vegetables (or maybe some specific vegetable?)
+99. sai114: late (as in "running late")
+100. dyap21: catch / take (someone's hand)
+101. mæk41: very / a lot (as in "thank you very much", "very satisfied", "she likes him a lot")
+102. påm114: be / get ready
+103. gåt21: hug
+104. huå32: head / hair
+105. xøn3 (or xün): floor
+106. sha2 sha24: slowly
+107. gan3 hai21 jai31: hold one's breath
+108. dom25: inhale
+109. song41: 送 / send (e.g. a message) / drive someone somewhere / give a gift
+110. hai25 nåi32 (approximate): give a massage
+111. yim21: be satisfied / 够 / "that was good"
+112. sang21: order
+113. jip21: court
+114. låi25: hundred
+115. bi32: year
+116. hu32: (high school) teacher (pronoun)
+117. rien41 / lien41: high school student
+118. ja3: indicates intention / going to / 要
+119. lœ41: quit / break up
+120. jam2 dai41: remember
+121. jån25: cheers / 干杯
+122. man32: he (pronoun)
+123. xiet21 (<- gliet?): hate
+124. sa luk21 (or nuk21): pleasant
+125. gå3: would (coordinates with ta3)
+126. put41 len41: joke (lit. "say play")
+127. pit21: do something wrong
+128. på21: stop / take a break / that's enough!
+129. ben43 ngai2 (bang41): how are things going? / is everything fine?
+130. jœ32: meet / 见面
+131. xåp3 gan31 (or gap2?): be together / be a couple / live together
+132. long3: sir / uncle (pronoun)
+133. ngai21: how
+134. mæk: mask
+135. mång32: 看 / look
+136. bon114 (or nun?): forward / straight ahead
 ## Guesses
 1. teng25: so (+adjective)
 2. køp4: finger
@@ -239,7 +252,7 @@
 8. du42: baby
 9. pe5: older sister
 10. do(t)3: letter
-11. le14: sea
+11. le14 (or le432or le432): sea
 12. sai21: sand
 13. såt2 chøn433: 好喝 / refreshing / fruity
 14. dœng4: only
@@ -285,86 +298,97 @@
 54. sap3 son11: lonely
 55. sak21 nång25: be careful
 56. xø3: thought / 以为
-57. mång32: can (ability)
-58. ba1 na lien41: student ID
-59. ding1: get to (a location) /  到
-60. nå21: to be awake
-61. hai21: get better (e.g. injury)
-62. ga4: would
-63. kliet41: hate
-64. lyo1: let (me) / i'll
-65. hai114: search
-66. kam4: draw
-67. lœng: about
-68. løng/røng: tell
-69. e ga san21 (?): letter
-70. ben (or maybe it was len?) ba41: play drums
-71. hi41: expletive
-72. xån433 (or was it xon?): person
-73. yœ433: many
-74. dang432: number of
-75. chat4: handsome
-76. ai21: hate
-77. shån251: cheers / 干杯
-78. me de: not anymore
-79. jip31: snack
-80. dau41: professor (pronoun)
-81. ye41: not a nice word
-82. på41: stop
-83. du32: look / show
-84. hø41 (or høn?) la (or lœ): better / fixed
-85. nåi31: a pose (for a picture)
-86. loi21: tasty
-87. gåt4 (+dong): everyone
-88. han1: turn
-89. cai25 (or zai): head
-90. pok3: use / recommend
-91. ya32 dåm1: lip balm
-92. huå1(4?): much
-93. ån42: reward
-94. lång2(5): tentative suggestion for action / let's
-95. ma3 song1: pay a visit
-96. le: or (conjunction)
-97. ni21: afraid
-98. pin11: run away
-99. mak41: acting / performance
-100. lai dit21: something on your face
-101. gap4 bau21: schoolbag
-102. chang114: elephant
-103. le4: call
-104. hie43: endearing term of address
-105. låt3: car
-106. hui1: take a means of transportation
-107. lu24 jak4: already know
-108. yak3 bång21: bed
-109. dai3: continuous aspect marker
-110. xiet3 jang21: 发呆
-111. gin21: use (perfume)
-112. bæt31 (or bet31): peppers
-113. du3: food
-114. mei31: younger sister
-115. øn21: other / else
-116. hæ1: visit / see (often as "ma hæ")
-117. mœn32: for (a length of time)
-118. mo1: agent / talent managing company
-119. di3 jai21: glad / happy
-120. lå2 wan3: reward
-121. gåt32: and then / filler word
-122. di24 hin: satisfied
-123. yik21: one more
-124. nau41: (get) cold
-125. du4 xån32: everyone
-126. lai32: shoulder
-127. dom dång1 mai25: inhale
-128. bau41 dång1 mai25: exhale
-129. køn21: make out
-130. jå: out of / from (e.g. eliminated from the game, walk out of the room) (preposition)
-131. fang41: indicates location (especially which part of a whole) (preposition)
-132. man: he (pronoun)
-133. hå ham: cannot
-134. så1: teach (or learn)
-135. bi21: year
-136. deng1 an24: propose / marry
-137. hau41: knee
-138. fang32: learn (or teach)
-139. hia32: older brother (pronoun)
+57. ba1 na lien41: student ID
+58. ding1: get to (a location) /  到
+59. nå21: to be awake
+60. hai21: get better (e.g. injury)
+61. lyo1: let (me) / i'll
+62. hai114: search
+63. kam4: draw
+64. lœng: about
+65. løng/røng: tell
+66. e ga san21 (?): letter
+67. ben (or maybe it was len?) ba41: play drums
+68. hi41: expletive
+69. xån433 (or was it xon?): person
+70. yœ433: many
+71. dang432: number of
+72. chat4: handsome
+73. ai21: hate
+74. me de: not anymore
+75. jip31: snack
+76. dau41: professor (pronoun)
+77. ye41: not a nice word
+78. du32: look / show / look for
+79. hø41 (or høn?) la (or lœ): better / fixed
+80. nåi31: a pose (for a picture)
+81. loi21: tasty
+82. gåt4 (+dong): everyone
+83. han1: turn
+84. cai25 (or zai): head
+85. pok3: use / recommend
+86. ya32 dåm1: lip balm
+87. huå1(4?): much
+88. ån42: reward
+89. lång2(5): tentative suggestion for action / let's
+90. ma3 song1: pay a visit
+91. le: or (conjunction)
+92. ni21: afraid
+93. pin11: run away
+94. mak41: acting / performance
+95. lai dit21: something on your face
+96. gap4 bau21: schoolbag
+97. chang114: elephant
+98. le4: call
+99. hie43: endearing term of address
+100. låt3: car
+101. hui1: take a means of transportation
+102. lu24 jak4: already know
+103. yak3 bång21: bed
+104. dai3: continuous aspect marker
+105. xiet3 jang21: 发呆
+106. gin21: use (perfume)
+107. bæt31 (or bet31): peppers
+108. du3: food
+109. mei31: younger sister
+110. øn21: other / else
+111. hæ1: visit / see (often as "ma hæ")
+112. mœn32: for (a length of time)
+113. mo1: agent / talent managing company
+114. di3 jai21: glad / happy
+115. lå2 wan3: reward
+116. gåt32: and then / filler word
+117. di24 hin: satisfied
+118. yik21: one more
+119. nau41: (get) cold
+120. duk3 xån32: everyone
+121. lai32: shoulder
+122. dom dång1 mai25: inhale
+123. bau41 dång1 mai25: exhale
+124. køn21: make out
+125. jå: out of / from (e.g. eliminated from the game, walk out of the room) (preposition)
+126. fang41: indicates location (especially which part of a whole) (preposition)
+127. hå ham: cannot
+128. så1: teach (or learn)
+129. bi21: year
+130. deng1 an24: propose / marry
+131. hau41: knee
+132. hia32: older brother (pronoun)
+133. xam1: laugh
+134. xit32: thought / 以为
+135. fang21: listen / sing a song
+136. na25: ma'am
+137. ha21 le gin33: bar (for drinks)
+138. rap3: out of (as in "scene 9 out of 10")
+139. bø41: to mind
+140. sa4 deng21: recently
+141. due41 gan33: (do some activity) together
+142. lœng3: start
+143. xå42: call
+144. cha33: tea
+145. chom1: make (tea)
+146. bang41: fine
+147. yim25: hungry
+148. bien21: arms
+149. bon1: still / straight ahead
+150. glœ je32: key?

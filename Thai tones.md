@@ -142,3 +142,13 @@
 - bœng43 ma41 å: did you just arrive?
 	- bœng42 ma31 xap: yes i did
 	- 41 + 41 -> 42 + 31?
+### Dec 25
+- isolated syllables while handwriting!!
+	- ga(t)3 shap24  pøn41 dai41 yik21!
+	- ha33 sa214 nang32 mai41 kåi41 sha tien15
+	- rak3 ga(t)3 dua32 ek21 pien32(3)
+	- shuœng41 læk41 sœn41 ai21 nit2
+- feelings
+	- 41 is quite slow to get started, maybe like 431 or 441
+	- except for sœn which went down surprisingly quickly!
+- obviously i'm not unbiased but the clusters seem to hold up relatively well so far?
